@@ -4,27 +4,27 @@
 
 # Kirill Shevelev
 
-Backend engineer building LLM systems in PHP/Laravel: retrieval, chat memory, provider routing. Remote, UTC+3. Open to Middle/Middle+ backend and AI roles.
+Backend engineer, PHP/Laravel. I build LLM features: RAG in n8n, chat memory, provider routing. Remote, UTC+3. Open to Middle/Middle+ backend and AI roles.
 
-At ItPelag I rewrote an event pipeline on Laravel, PostgreSQL and RabbitMQ: 3.7-4.7x throughput and about 13x fewer DB writes per event. I also built the backend for a multimodal-LLM knowledge base (Laravel Octane, Typesense, OpenAPI, Prometheus) and a PHP SDK plus load-test harness.
+At ItPelag I rewrote an event pipeline on Laravel, PostgreSQL and RabbitMQ: 3.7-4.7x throughput and about 13x fewer DB writes per event. I also worked on the backend of a multimodal-LLM knowledge base (Laravel Octane, Typesense, OpenAPI, Prometheus and Grafana) and built its RAG pipeline in n8n. I wrote a PHP SDK and a load-test harness.
 
-### Selected work
+### Projects
 
-| Project | What it proves | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| [AiChat](https://github.com/de5peratee/AiChat) | 7-service LLM chat: streaming, layered memory, moderation, provider routing, one-command keyless demo | Laravel, Reverb, PostgreSQL, Redis, Vue 3 |
-| [Litcoms](https://litcoms.ru) (commercial, private code) | Full-cycle delivery for a comic center: brief, architecture, DB, catalog, subscriptions, moderation, multilingual, deployment | Laravel, MoonShine, MySQL, S3 |
-| [FootballFantasy](https://github.com/de5peratee/FootballFantasy) | Domain modeling, auth, tournaments, drafts, player comparison | Laravel, MySQL, Blade |
+| [AiChat](https://github.com/de5peratee/AiChat) | 7 services, 52 test files, 65 smoke checks. Streaming, pins and summaries for memory, moderation, provider routing. | Laravel, Reverb, PostgreSQL, Redis, Vue 3 |
+| [Litcoms](https://litcoms.ru) (commercial, private code) | Comic publishing platform: PDF and cover upload, age-rated moderation, subscriptions. 102 tests, 14 MoonShine resources. | Laravel, MoonShine, MySQL, S3 |
+| [FootballFantasy](https://github.com/de5peratee/FootballFantasy) | Tournaments, drafts, player comparison. | Laravel, MySQL, Blade |
 
-### How I build LLM systems
+### Notes from building AiChat
 
-- Provider calls have timeouts, retries and a circuit breaker; failures are observable.
-- Memory is layered: pins, summaries, importance scoring, not just a growing transcript.
-- Every service has a contract and a smoke path; 65 end-to-end checks run against the gateway.
-- Specs and tickets live in the repo; AI drafts, I review and verify.
+- Provider calls have timeouts, retries and a circuit breaker. When a provider fails, the error is handled and visible.
+- Memory is pins plus rolling summaries. The pgvector table is a stub; retrieval is not built yet.
+- The gateway has an OpenAPI spec and a smoke script with 65 checks.
+- Specs and tickets are in the repo. I use AI to draft; I review and verify.
 
 ### Currently
 
-Building AiChat. Next: publishing latency and cost benchmarks.
+Still building AiChat. Next: latency and cost benchmarks.
 
 [Portfolio](https://de5perate.ru/) · [LinkedIn](https://www.linkedin.com/in/kirillshevelev/) · [Telegram](https://t.me/de5perate) · [Email](mailto:de5perate@mail.ru)

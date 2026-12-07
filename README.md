@@ -12,7 +12,7 @@ At ItPelag I rewrote an event pipeline on Laravel, PostgreSQL and RabbitMQ: 3.7-
 
 | Project | What it is | Stack |
 |---|---|---|
-| [AiChat](https://github.com/de5peratee/AiChat) | 7 services, 52 test files, 65 smoke checks. Streaming, pins and summaries for memory, moderation, provider routing. | Laravel, Reverb, PostgreSQL, Redis, Vue 3 |
+| [AiChat](https://github.com/de5peratee/AiChat) | Laravel microservice monorepo, 52 test files, 65 smoke checks. Streaming, pins and summaries for memory, moderation, provider selection. | Laravel, Reverb, PostgreSQL, Redis, Vue 3 |
 | [Litcoms](https://litcoms.ru) (commercial, private code) | Comic publishing platform: PDF and cover upload, age-rated moderation, subscriptions. 102 tests, 14 MoonShine resources. | Laravel, MoonShine, MySQL, S3 |
 | [FootballFantasy](https://github.com/de5peratee/FootballFantasy) | Tournaments, drafts, player comparison. | Laravel, MySQL, Blade |
 

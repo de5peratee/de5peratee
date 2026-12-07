@@ -4,7 +4,7 @@
 
 # Kirill Shevelev
 
-Backend engineer, PHP/Laravel. I build LLM features: RAG in n8n, chat memory, provider routing. Remote, UTC+3. Open to Middle/Middle+ backend and AI roles.
+PHP/Laravel backend engineer. I've shipped a RAG pipeline in production; I build LLM chat backends on the side: streaming, memory, provider routing. Remote, UTC+3.
 
 At ItPelag I reworked an event pipeline on Laravel, PostgreSQL and RabbitMQ: 3.7-4.7x throughput and about 13x fewer DB writes per event. I also worked on the backend of a multimodal-LLM knowledge base (Laravel Octane, Typesense, OpenAPI, Prometheus and Grafana) and built a RAG pipeline in n8n for an internal news knowledge base. I worked on the PHP SDK and built a load-test harness.
 
@@ -26,5 +26,7 @@ At ItPelag I reworked an event pipeline on Laravel, PostgreSQL and RabbitMQ: 3.7
 ### Currently
 
 Still building AiChat. Next: latency and cost benchmarks.
+
+Open to Middle/Middle+ backend roles with LLM work, remote.
 
 [Portfolio](https://de5perate.ru/) · [LinkedIn](https://www.linkedin.com/in/kirillshevelev/) · [Telegram](https://t.me/de5perate) · [Email](mailto:de5perate@mail.ru)

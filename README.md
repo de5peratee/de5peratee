@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Kirill Shevelev" width="100%" />
+  <img src="https://raw.githubusercontent.com/de5peratee/de5peratee/39db8cc/assets/banner.svg" alt="Kirill Shevelev" width="100%" />
 </p>
 
 AI/LLM engineer and backend developer. Currently at ItPelag, where I build RAG systems and LLM products. I care about retrieval quality, latency, and cost.

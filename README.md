@@ -6,7 +6,7 @@
 
 Backend engineer, PHP/Laravel. I build LLM features: RAG in n8n, chat memory, provider routing. Remote, UTC+3. Open to Middle/Middle+ backend and AI roles.
 
-At ItPelag I rewrote an event pipeline on Laravel, PostgreSQL and RabbitMQ: 3.7-4.7x throughput and about 13x fewer DB writes per event. I also worked on the backend of a multimodal-LLM knowledge base (Laravel Octane, Typesense, OpenAPI, Prometheus and Grafana) and built its RAG pipeline in n8n. I wrote a PHP SDK and a load-test harness.
+At ItPelag I reworked an event pipeline on Laravel, PostgreSQL and RabbitMQ: 3.7-4.7x throughput and about 13x fewer DB writes per event. I also worked on the backend of a multimodal-LLM knowledge base (Laravel Octane, Typesense, OpenAPI, Prometheus and Grafana) and built a RAG pipeline in n8n for an internal news knowledge base. I worked on the PHP SDK and built a load-test harness.
 
 ### Projects
 

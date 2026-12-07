@@ -12,7 +12,7 @@ AI/LLM engineer and backend developer. Currently at ItPelag, where I build RAG s
 
 ### Work
 
-- **[Parascribe](https://github.com/de5peratee/parascribe)**: Self-hosted transcription for long recordings. React UI, VAD chunking, Celery workers, timestamped SRT, VTT, TXT, JSON.
+- **[Parascribe](https://github.com/de5peratee/parascribe)**: Self-hosted transcription for long recordings. React UI, VAD chunking, timestamped SRT, VTT, TXT, JSON.
 - **[FootballFantasy](https://github.com/de5peratee/FootballFantasy)**: Laravel backend for a fantasy football game. Tournaments, drafts, teams, player comparison, auth.
 - **[The Hive](https://github.com/de5peratee/The_Hive)**: Unity/C# management and strategy game about a bee hive. Team project, alpha. [Demo](https://drive.google.com/file/d/1Qb0YLfE-yYqMpqbVWBxwnRpVs-5vwqrt/view)
 
@@ -33,7 +33,6 @@ AI/LLM engineer and backend developer. Currently at ItPelag, where I build RAG s
   <img src="https://img.shields.io/badge/OpenAI_API-0f2a22?style=flat-square&labelColor=050a08&logo=openai&logoColor=b9ebd9" alt="OpenAI API" />
   <img src="https://img.shields.io/badge/n8n-0f2a22?style=flat-square&labelColor=050a08" alt="n8n" />
   <img src="https://img.shields.io/badge/Typesense-0f2a22?style=flat-square&labelColor=050a08" alt="Typesense" />
-  <img src="https://img.shields.io/badge/Celery-0f2a22?style=flat-square&labelColor=050a08&logo=celery&logoColor=b9ebd9" alt="Celery" />
   <img src="https://img.shields.io/badge/FFmpeg-0f2a22?style=flat-square&labelColor=050a08&logo=ffmpeg&logoColor=b9ebd9" alt="FFmpeg" />
   <img src="https://img.shields.io/badge/Prometheus-0f2a22?style=flat-square&labelColor=050a08&logo=prometheus&logoColor=b9ebd9" alt="Prometheus" />
   <img src="https://img.shields.io/badge/Grafana-0f2a22?style=flat-square&labelColor=050a08&logo=grafana&logoColor=b9ebd9" alt="Grafana" />

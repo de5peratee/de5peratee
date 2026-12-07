@@ -46,8 +46,6 @@ AI/LLM engineer and backend developer. Currently at ItPelag, where I build RAG s
   <img src="https://img.shields.io/badge/RAG-1e5c4f?style=flat-square&labelColor=050a08" alt="RAG" />
   <img src="https://img.shields.io/badge/Python-1e5c4f?style=flat-square&labelColor=050a08&logo=python&logoColor=b9ebd9" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-1e5c4f?style=flat-square&labelColor=050a08&logo=fastapi&logoColor=b9ebd9" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/LangChain-1e5c4f?style=flat-square&labelColor=050a08" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1e5c4f?style=flat-square&labelColor=050a08" alt="LangGraph" />
   <img src="https://img.shields.io/badge/LlamaIndex-1e5c4f?style=flat-square&labelColor=050a08" alt="LlamaIndex" />
   <img src="https://img.shields.io/badge/AI_Agents-1e5c4f?style=flat-square&labelColor=050a08" alt="AI Agents" />
   <img src="https://img.shields.io/badge/Prompt_Engineering-1e5c4f?style=flat-square&labelColor=050a08" alt="Prompt Engineering" />
@@ -62,4 +60,4 @@ AI/LLM engineer and backend developer. Currently at ItPelag, where I build RAG s
 
 ### Currently
 
-Building a public RAG service with an evaluation harness, and a LangGraph agent with human-in-the-loop approval.
+Building a public RAG service with an evaluation harness, and an AI agent with human-in-the-loop approval.

@@ -6,14 +6,14 @@
 
 PHP/Laravel backend engineer. I built an internal RAG workflow in n8n; I build LLM chat backends on the side: streaming, memory, provider selection. Remote, UTC+3.
 
-At ItPelag I reworked an event pipeline on Laravel, PostgreSQL and RabbitMQ. In load-test measurements, throughput improved 3.7-4.7x and PostgreSQL writes per event dropped about 13x. I also worked on the backend of a multimodal LLM knowledge base (Laravel Octane, Typesense, OpenAPI, Prometheus and Grafana) and built a RAG workflow in n8n for an internal news knowledge base. I built a load-test harness.
+At ItPelag I reworked an event pipeline on Laravel and PostgreSQL. In load-test measurements, throughput improved 3.7-4.7x and PostgreSQL writes per event dropped about 13x. I also worked on the backend of a multimodal LLM knowledge base (Laravel Octane, Typesense, OpenAPI, Prometheus and Grafana) and built a RAG workflow in n8n for an internal news knowledge base. I built a load-test harness.
 
 ### Projects
 
 | Project | What it is | Stack |
 |---|---|---|
 | [AiChat](https://github.com/de5peratee/AiChat) | Laravel microservice monorepo, tests across seven services, 65 smoke checks. Streaming, pins and summaries for memory, moderation, provider selection. | Laravel, Reverb, PostgreSQL, Redis, Vue 3 |
-| [Litcoms](https://litcoms.ru) (commercial, private code) | Platform where authors publish comics: PDF and cover upload, moderation with age ratings, subscriptions. 102 tests, MoonShine admin. | Laravel, MoonShine, MySQL, S3 |
+| Litcoms (commercial, private code) | Platform where authors publish comics: PDF and cover upload, moderation with age ratings, subscriptions. 102 tests, MoonShine admin. | Laravel, MoonShine, MySQL, S3 |
 | [FootballFantasy](https://github.com/de5peratee/FootballFantasy) | Tournaments, drafts, player comparison. | Laravel, MySQL, Blade |
 
 ### Notes from building AiChat

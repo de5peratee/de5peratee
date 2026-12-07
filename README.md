@@ -4,7 +4,11 @@
 
 AI/LLM engineer and backend developer. Currently at ItPelag, where I build RAG systems and LLM products. I care about retrieval quality, latency, and cost.
 
-[Portfolio](https://de5perate.ru/) · [Telegram](https://t.me/de5perate) · [Email](mailto:pirat-29_29@mail.ru)
+<p align="left">
+  <a href="https://de5perate.ru/"><img src="https://img.shields.io/badge/Portfolio-de5perate.ru-b9ebd9?style=flat-square&labelColor=050a08&logo=google-chrome&logoColor=b9ebd9" alt="Portfolio" /></a>
+  <a href="https://t.me/de5perate"><img src="https://img.shields.io/badge/Telegram-@de5perate-1e5c4f?style=flat-square&labelColor=050a08&logo=telegram&logoColor=b9ebd9" alt="Telegram" /></a>
+  <a href="mailto:pirat-29_29@mail.ru"><img src="https://img.shields.io/badge/Email-pirat--29__29@mail.ru-c08a52?style=flat-square&labelColor=050a08&logo=gmail&logoColor=f1e9da" alt="Email" /></a>
+</p>
 
 ### Work
 
@@ -14,7 +18,16 @@ AI/LLM engineer and backend developer. Currently at ItPelag, where I build RAG s
 
 ### Stack
 
-PHP/Laravel, PostgreSQL, Redis, RabbitMQ, Docker, GitLab CI, OpenAI API, n8n.
+<p align="left">
+  <img src="https://img.shields.io/badge/PHP-0f2a22?style=flat-square&logo=php&logoColor=b9ebd9" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-0f2a22?style=flat-square&logo=laravel&logoColor=b9ebd9" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Python-0f2a22?style=flat-square&logo=python&logoColor=b9ebd9" alt="Python" />
+  <img src="https://img.shields.io/badge/OpenAI_API-0f2a22?style=flat-square&logo=openai&logoColor=b9ebd9" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0f2a22?style=flat-square&logo=postgresql&logoColor=b9ebd9" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-0f2a22?style=flat-square&logo=redis&logoColor=b9ebd9" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-0f2a22?style=flat-square&logo=docker&logoColor=b9ebd9" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitLab_CI-0f2a22?style=flat-square&logo=gitlab&logoColor=b9ebd9" alt="GitLab CI" />
+</p>
 
 ### Currently
 

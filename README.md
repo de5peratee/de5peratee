@@ -12,7 +12,7 @@ AI/LLM engineer and backend developer. Currently at ItPelag, where I build RAG s
 
 ### Work
 
-- **[Parascribe](https://github.com/de5peratee/parascribe)**: Self-hosted parallel transcription. VAD chunking, Celery workers, timestamped SRT, VTT, TXT.
+- **[Parascribe](https://github.com/de5peratee/parascribe)**: Self-hosted transcription for long recordings. React UI, VAD chunking, Celery workers, timestamped SRT, VTT, TXT, JSON.
 - **[FootballFantasy](https://github.com/de5peratee/FootballFantasy)**: Laravel backend for a fantasy football game. Tournaments, drafts, teams, player comparison, auth.
 - **[The Hive](https://github.com/de5peratee/The_Hive)**: Unity/C# management and strategy game about a bee hive. Team project, alpha. [Demo](https://drive.google.com/file/d/1Qb0YLfE-yYqMpqbVWBxwnRpVs-5vwqrt/view)
 

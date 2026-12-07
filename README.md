@@ -12,7 +12,7 @@ At ItPelag I rewrote an event pipeline on Laravel, PostgreSQL and RabbitMQ: 3.7-
 
 | Project | What it proves | Stack |
 |---|---|---|
-| [AiChat](https://github.com/de5peratee/AiChat) | 7-service LLM chat: streaming, layered memory, moderation, provider failover, one-command keyless demo | Laravel, Reverb, PostgreSQL/pgvector, Redis, Vue 3 |
+| [AiChat](https://github.com/de5peratee/AiChat) | 7-service LLM chat: streaming, layered memory, moderation, provider routing, one-command keyless demo | Laravel, Reverb, PostgreSQL, Redis, Vue 3 |
 | [Litcoms](https://litcoms.ru) (commercial, private code) | Full-cycle delivery for a comic center: brief, architecture, DB, catalog, subscriptions, moderation, multilingual, deployment | Laravel, MoonShine, MySQL, S3 |
 | [FootballFantasy](https://github.com/de5peratee/FootballFantasy) | Domain modeling, auth, tournaments, drafts, player comparison | Laravel, MySQL, Blade |
 
@@ -20,7 +20,7 @@ At ItPelag I rewrote an event pipeline on Laravel, PostgreSQL and RabbitMQ: 3.7-
 
 - Provider calls have timeouts, retries and a circuit breaker; failures are observable.
 - Memory is layered: pins, summaries, importance scoring, not just a growing transcript.
-- Every service has a contract and a smoke path; 42 end-to-end checks run against the gateway.
+- Every service has a contract and a smoke path; 65 end-to-end checks run against the gateway.
 - Specs and tickets live in the repo; AI drafts, I review and verify.
 
 ### Currently
